@@ -1,0 +1,185 @@
+{
+  "schema": 2,
+  "modules": {
+    "_setup_core": {
+      "sha256": "1180edb78867221c8969e223a8b9afaca4332e8d24c3f1b18a2f9d3321a3b82f",
+      "size": 1903,
+      "version": "1.0",
+      "url": "modules/_setup_core-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "Setup definitions",
+        "id": "Definisi Persiapan"
+      },
+      "description": {
+        "en": "The steps shown on the Setup page: browser, sign-ins, dependencies and settings.",
+        "id": "Langkah yang tampil di halaman Persiapan: browser, login, dependensi, dan pengaturan."
+      },
+      "min_shell": "1.0",
+      "hidden": true
+    },
+    "a1d_suite": {
+      "sha256": "08c1af2d88880dd11399aca7951a2d38032b4371353a723a7c74496d33e70bc0",
+      "size": 524532,
+      "version": "1.0",
+      "url": "modules/a1d_suite-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "A1D Suite",
+        "id": null
+      },
+      "description": {
+        "en": "Upscale images and remove backgrounds in batch through the A1D API with your API keys.",
+        "id": "Upscale gambar dan hapus latar secara massal lewat API A1D dengan API key kamu."
+      },
+      "min_shell": "1.0"
+    },
+    "ai_remotion": {
+      "sha256": "d27a3309cb283ff1f62c0ff848fd3e90a36ee150448daa7b510e89ac7cca111f",
+      "size": 713222,
+      "version": "1.0",
+      "url": "modules/ai_remotion-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "AI Remotion Generator",
+        "id": null
+      },
+      "description": {
+        "en": "Create Remotion motion graphics from an idea or a reference image through an AI chat in Brave, then render MP4 videos.",
+        "id": "Buat motion graphic Remotion dari ide atau gambar referensi lewat obrolan AI di Brave, lalu render video MP4."
+      },
+      "min_shell": "1.0"
+    },
+    "auto_metadata": {
+      "sha256": "3a3c3f1ff7c22c74579ec8ac6c00c541f8d8bcd27f1899f1998578cb1b6f0c25",
+      "size": 416629,
+      "version": "1.0",
+      "url": "modules/auto_metadata-1.0.zip",
+      "notes": "",
+      "name": "Auto Metadata",
+      "description": {
+        "en": "AI-written titles, descriptions, and keywords for images, vectors, and videos. Exports CSV and embeds metadata.",
+        "id": "Judul, deskripsi, dan keyword buatan AI untuk gambar, vector, dan video. Ekspor CSV dan sematkan metadata."
+      },
+      "min_shell": "1.0"
+    },
+    "background_remover": {
+      "sha256": "8b63b3d41f42c13058794d23b6a30d87d20d0a1b82fe4d7119d1900a1a195c76",
+      "size": 330215,
+      "version": "1.0",
+      "url": "modules/background_remover-1.0.zip",
+      "notes": "",
+      "name": "Background Remover",
+      "description": {
+        "en": "Remove image backgrounds in batch through Pixelcut using an automated Chrome browser.",
+        "id": "Hapus latar gambar secara massal lewat Pixelcut dengan browser Chrome otomatis."
+      },
+      "min_shell": "1.0"
+    },
+    "firefly_generator": {
+      "sha256": "0880e19ce93e0c1363afaa22bd07f6d16781e0e8ae86e29d47c53d6810b2563e",
+      "size": 361545,
+      "version": "1.0",
+      "url": "modules/firefly_generator-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "Firefly Generator",
+        "id": null
+      },
+      "description": {
+        "en": "Generate images and videos in batch through Adobe Firefly with a Bearer token.",
+        "id": "Buat gambar dan video massal lewat Adobe Firefly dengan Bearer token."
+      },
+      "min_shell": "1.0"
+    },
+    "html_motion_generator": {
+      "sha256": "99704b561893334414e440b1c1d4aa8ecf902fffb7f93e0085da5f8cf1f9a2bc",
+      "size": 681931,
+      "version": "1.0",
+      "url": "modules/html_motion_generator-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "HTML Motion Generator",
+        "id": null
+      },
+      "description": {
+        "en": "Create looping motion graphics as HTML from an idea or a reference image through an AI chat in Brave, then export MOV, WebM, MP4 or PNG with a transparent or solid background.",
+        "id": "Buat motion graphic loop berbasis HTML dari ide atau gambar referensi lewat obrolan AI di Brave, lalu ekspor MOV, WebM, MP4, atau PNG dengan latar transparan atau solid."
+      },
+      "min_shell": "1.0"
+    },
+    "motion_generator": {
+      "sha256": "6283479e4c30c23e37ce844c124e51a50e950349ad80f834c942a88817517f51",
+      "size": 685298,
+      "version": "1.0",
+      "url": "modules/motion_generator-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "Motion Background Generator",
+        "id": null
+      },
+      "description": {
+        "en": "Make looping motion background videos from 68 procedural patterns, palettes, overlays and symmetry.",
+        "id": "Buat video latar bergerak dari 68 pola prosedural, palet, overlay, dan simetri."
+      },
+      "min_shell": "1.0"
+    },
+    "pngtree_helper": {
+      "sha256": "686d74551a0627f33cffe6d3df3c120105dd17c67bf81820d259295ab73bdb8c",
+      "size": 302521,
+      "version": "1.0",
+      "url": "modules/pngtree_helper-1.0.zip",
+      "notes": "",
+      "name": "PNGTree Helper",
+      "description": {
+        "en": "Resize, change DPI, and compress to ZIP for PNG and JPG, one step at a time or as a single workflow.",
+        "id": "Ubah ukuran, ubah DPI, dan kompres ZIP untuk PNG dan JPG, satu per satu atau sebagai satu alur."
+      },
+      "min_shell": "1.0"
+    },
+    "voice_over_generator": {
+      "sha256": "983ccb27c34fb14611cfd7c88aa93ae1115f6833d3a5dc2853cb5e230d584a98",
+      "size": 419478,
+      "version": "1.0",
+      "url": "modules/voice_over_generator-1.0.zip",
+      "notes": "",
+      "name": {
+        "en": "Voice Over Generator",
+        "id": null
+      },
+      "description": {
+        "en": "Turn a script into a voice over with Google AI Studio (MP3, TXT and word-by-word SRT), or make an SRT subtitle from an audio file you already have.",
+        "id": "Ubah naskah menjadi voice over lewat Google AI Studio (MP3, TXT, dan SRT per kata), atau buat subtitle SRT dari file audio yang sudah ada."
+      },
+      "min_shell": "1.0"
+    }
+  },
+  "ui": {
+    "sha256": "96341868c5afb84dc4c4d2f301679232af96fbbe39be7048c48f278b85d9d1ca",
+    "size": 202577,
+    "version": "1.0",
+    "url": "ui/ui-1.0.zip",
+    "min_shell": "1.0",
+    "notes": ""
+  },
+  "packs": {
+    "media": {
+      "sha256": "88af21e2ee15c303acf694efbf06008cd82a16e23aa397c124735d27f04d1177",
+      "size": 107410853,
+      "version": "1.0",
+      "url": "https://github.com/reenz-release/reenz-suite-updates/releases/download/packs-1.0/media-1.0.zip"
+    },
+    "remotion": {
+      "sha256": "921f5da4f9faed5856723719fc056d5d89e002c297aca653295e5395a9bbb87f",
+      "size": 231596227,
+      "version": "1.0",
+      "url": "https://github.com/reenz-release/reenz-suite-updates/releases/download/packs-1.0/remotion-1.0.zip"
+    },
+    "voice": {
+      "sha256": "24b3e3d79e64b60a35e638417a237aeb4bf2caa3e7ecb4b6ec3825c4f14a4ee4",
+      "size": 661175058,
+      "version": "1.0",
+      "url": "https://github.com/reenz-release/reenz-suite-updates/releases/download/packs-1.0/voice-1.0.zip"
+    }
+  }
+}
