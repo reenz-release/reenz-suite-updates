@@ -19,8 +19,8 @@
       "hidden": true
     },
     "a1d_suite": {
-      "sha256": "08c1af2d88880dd11399aca7951a2d38032b4371353a723a7c74496d33e70bc0",
-      "size": 524532,
+      "sha256": "a77215340bf4af2f9f8130ae2ec636f87c14d37e53d481e7206c4616a4fb7fcd",
+      "size": 524523,
       "version": "1.0",
       "url": "modules/a1d_suite-1.0.zip",
       "notes": "",
@@ -155,8 +155,8 @@
     }
   },
   "ui": {
-    "sha256": "96341868c5afb84dc4c4d2f301679232af96fbbe39be7048c48f278b85d9d1ca",
-    "size": 202577,
+    "sha256": "eb2463a0dae0d3051d7e8814f19253b43ac01fd7bad4ead78bdd3daab1a9dfb8",
+    "size": 203182,
     "version": "1.0",
     "url": "ui/ui-1.0.zip",
     "min_shell": "1.0",
