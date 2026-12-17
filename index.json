@@ -93,11 +93,14 @@
       "min_shell": "1.0"
     },
     "html_motion_generator": {
-      "sha256": "99704b561893334414e440b1c1d4aa8ecf902fffb7f93e0085da5f8cf1f9a2bc",
-      "size": 681931,
-      "version": "1.0",
-      "url": "modules/html_motion_generator-1.0.zip",
-      "notes": "",
+      "sha256": "c6f9f3457238bc246ef70ead7831757063d31784dd509b283c064f84f9e01ca7",
+      "size": 682332,
+      "version": "1.1",
+      "url": "modules/html_motion_generator-1.1.zip",
+      "notes": {
+        "en": "Text size now matches the video resolution, so it is no longer too small.",
+        "id": "Ukuran teks sekarang mengikuti resolusi video, jadi tidak terlalu kecil lagi."
+      },
       "name": {
         "en": "HTML Motion Generator",
         "id": null
